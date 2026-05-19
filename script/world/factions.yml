@@ -1,0 +1,72 @@
+factions:
+  righteous:
+    - id: tianheng
+      name: 天衡派
+      base: 云顶山脉·天衡峰
+      leader: 掌门白衡真
+      style: 正统剑法，重规矩
+      motto: 衡量天下，剑正人心
+      reputation: 武林剑派之首，门派名号加成稳定
+      notable_members:
+        - 白衡真（掌门）
+        - 钟不鸣（长老）
+        - 苏暮寒（弃徒）
+        - 沈清霜（弟子）
+    - id: guizhen
+      name: 归真门
+      base: 云顶山脉·归真阁
+      leader: 门主叶归真
+      style: 内功修真，返璞归真
+      motto: 万法归真
+      reputation: 内功传承深厚，门下弟子内力绵长
+      notable_members:
+        - 叶归真（门主）
+        - 秦无心（首徒）
+    - id: due
+      name: 渡厄寺
+      base: 云顶山脉·渡厄峰
+      leader: 方丈苦渡禅师
+      style: 佛门武学，修心制敌
+      motto: 渡厄渡己
+      reputation: 不争名号反得清名，门派声望独特
+      notable_members:
+        - 苦渡禅师（方丈）
+        - 悟尘（知客僧）
+        - 无嗔（退隐老僧，无名先生旧友）
+  heretical:
+    - id: shigu
+      name: 噬骨堂
+      base: 幽篁泽深处
+      leader: 堂主骨无涯
+      style: 邪功秘术，以敌养己
+      motto: 骨肉为食，名号为粮
+      reputation: 靠恐惧维系的声望，名号极不稳定
+      notable_members:
+        - 骨无涯（堂主）
+        - 骨蛇（分堂主）
+        - 柳暗（叛逃军人，已投靠噬骨堂）
+    - id: youhua
+      name: 幽花宫
+      base: 幽篁泽·幽花秘境
+      leader: 宫主花无痕
+      style: 幻术轻功，亦正亦邪
+      motto: 花开见我，花落无踪
+      reputation: 神秘莫测，名号如花般难以捉摸
+      notable_members:
+        - 花无痕（宫主）
+        - 花弄影（逃宫弟子）
+        - 花无言（守门人）
+        - 千面狐（叛逃弟子）
+  wild:
+    description: 散落在江湖各处的独立游侠与地方势力，无统一组织
+    notable_figures:
+      - name: 无名先生
+        true_identity: 陆无名（陆小鲜之父）
+        status: 已失踪三十年
+        significance: 牺牲名号封印"无名之殇"
+      - name: 马三刀
+        identity: 烟霞镇码头帮主
+        style: 朴实刀法
+      - name: 钱大勺
+        identity: 醉鲜楼老板
+        style: 追债功（误打误撞习得）
