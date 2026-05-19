@@ -1,0 +1,38 @@
+bond_states:
+  - level: 1
+    name: 点头之交
+    combat_effect: 无协作技能
+    sidequest_effect: 同伴个人支线不开放
+    dialogue_effect: 基础对话选项
+  - level: 2
+    name: 酒友
+    combat_effect: 解锁1个基础协作技能
+    sidequest_effect: 同伴个人支线第一章开放
+    dialogue_effect: 解锁私人话题对话
+  - level: 3
+    name: 过命交
+    combat_effect: 解锁2个进阶协作技能
+    sidequest_effect: 同伴个人支线全章开放
+    dialogue_effect: 解锁深层对话选项
+  - level: 4
+    name: 生死相托
+    combat_effect: 解锁终极协作技能
+    sidequest_effect: 同伴个人支线隐藏结局开放
+    dialogue_effect: 解锁全部对话选项，包含真实心声
+
+companion_skills:
+  su_muhan:
+    level_2: 剑影同调——苏暮寒的剑法与主角同步，增加15%伤害
+    level_3_a: 衡山合璧——双剑合击，高伤害+破防
+    level_3_b: 逆流反击——苏暮寒替主角反弹一次致命攻击
+    level_4: 无名双剑——两人同时施放终极技，伤害叠加
+  hua_nongying:
+    level_2: 花影掩护——花弄影短暂吸引敌人注意
+    level_3_a: 花瓣迷阵——大范围致盲+减速
+    level_3_b: 影遁救援——花弄影将主角从危险位置拉走
+    level_4: 幻花同归——花弄影和主角同时隐身，短暂无敌
+  lao_tie:
+    level_2: 铁壁挡——老铁替主角挡一次攻击
+    level_3_a: 破军合击——老铁先扛后攻，创造破绽
+    level_3_b: 军阵协同——老铁的防御范围覆盖主角
+    level_4: 铁壁——老铁终极防御，全队免疫一次致命伤害

@@ -1,0 +1,163 @@
+skill_tree:
+  martial_arts:
+    name: 正经武学
+    source: 苏暮寒教授
+    description: 正统功法，稳定可靠，场面正经
+    tiers:
+      - tier: 1
+        unlock: 苏暮寒教学（第一幕）
+        skills:
+          - id: basic_sword
+            name: 基础剑法
+            type: 攻击
+            damage_tier: 基础
+            description: 苏暮寒手把手教的入门剑法
+          - id: basic_punch
+            name: 基础拳法
+            type: 攻击
+            damage_tier: 基础
+            description: 最朴素的出拳方式
+      - tier: 2
+        unlock: 论剑大会前苏暮寒教学
+        skills:
+          - id: tianheng_stance
+            name: 天衡剑势
+            type: 攻击
+            damage_tier: 中
+            description: 天衡派入门剑招，稳如衡山
+          - id: steady_breath
+            name: 稳息法
+            type: 内功
+            effect: 恢复内力
+            description: 调息养气，循序渐进
+      - tier: 3
+        unlock: 苏暮寒交情≥酒友
+        skills:
+          - id: guizhen_fist
+            name: 归真拳
+            type: 攻击
+            damage_tier: 高
+            description: 返璞归真，一拳破万法
+          - id: reverse_flow
+            name: 逆流诀
+            type: 内功
+            effect: 反弹伤害
+            description: 以彼之力还施彼身
+      - tier: 4
+        unlock: 完成渡厄寺·心魔试炼副本
+        skills:
+          - id: due_clarity
+            name: 渡厄明心
+            type: 被动
+            effect: 名号波动时修为不全归零
+            description: 明心见性，不为虚名所困
+          - id: breaking_attachment
+            name: 破执剑
+            type: 攻击
+            damage_tier: 极高
+            description: 斩断执念的一剑
+      - tier: 5
+        unlock: 第四幕主线
+        skills:
+          - id: nameless_sword_intent
+            name: 无名剑意
+            type: 终极
+            damage_tier: 传说级
+            description: 无名之辈的剑意——不求名，但求真
+
+  cookway:
+    name: 厨道奇招
+    source: 厨道即武道支线
+    description: 厨具和做菜技巧发展出的独门招式，效果强但场面滑稽
+    tiers:
+      - tier: 1
+        unlock: 厨道即武道·第一章（烟霞镇）
+        skills:
+          - id: wok_shield
+            name: 锅铲格挡
+            type: 防御
+            effect: 格挡正面攻击
+            flavor: 拿铁锅当盾，锅上留下刀痕——"这口锅跟我十年了，你赔不起"
+          - id: spicy_blind
+            name: 辣椒油致盲
+            type: 控制
+            effect: 致盲3秒
+            flavor: 从怀里掏出一把辣椒油泼过去——"尝尝我醉鲜楼的秘制辣油"
+      - tier: 2
+        unlock: 厨道即武道·第二章（云顶山脉）
+        skills:
+          - id: steamer_smoke
+            name: 蒸笼烟幕
+            type: 控制
+            effect: 隐身5秒
+            flavor: 掀开随身蒸笼，白雾翻涌——"趁热吃！"然后人没了
+          - id: soup_wave
+            name: 以汤代掌
+            type: 攻击
+            damage_tier: 中
+            flavor: 一掌推出如汤泼面，热力透骨——"这碗汤，敬你"
+      - tier: 3
+        unlock: 厨道即武道·第三章（幽篁泽）
+        skills:
+          - id: fire_control
+            name: 火候掌
+            type: 攻击
+            damage_tier: 高
+            effect: 高伤害+灼烧
+            flavor: 掌心如灶火，一掌炙如烈焰——"火候到了"
+          - id: knife_work_flurry
+            name: 刀工乱舞
+            type: 连击
+            damage_tier: 中×5
+            flavor: 切菜手速用在刀上，五连斩——"切萝卜练的"
+      - tier: 4
+        unlock: 厨道即武道·第四章（霜城）
+        skills:
+          - id: boiling_rage
+            name: 沸汤怒
+            type: 爆发
+            damage_tier: 极高
+            flavor: 全身内力如汤烧滚——"谁碰了我的锅！"
+          - id: cold_noodle
+            name: 冷面定心
+            type: 防御
+            effect: 免疫控制5秒
+            flavor: 冷面如铁，心如止水——"面已经过凉水了"
+      - tier: 5
+        unlock: 厨道即武道·终章
+        skills:
+          - id: pot_return
+            name: 汤锅归元
+            type: 终极
+            damage_tier: 传说级
+            flavor: 万物归锅，一锅端了——将所有厨道技巧融为一击
+
+  combo_skills:
+    name: 混搭技
+    description: 正经武学+厨道奇招的高级组合技，呼应"歪打正着"主题
+    skills:
+      - id: fire_sword
+        name: 火候剑
+        combo: [fire_control, tianheng_stance]
+        type: 攻击
+        damage_tier: 极高+灼烧
+        description: 剑上裹火候，天衡剑势带上了厨道的热力
+      - id: steam_escape
+        name: 烟遁剑
+        combo: [steamer_smoke, basic_sword]
+        type: 控制+攻击
+        damage_tier: 中
+        description: 蒸笼烟幕中出剑——敌不见我我见敌
+      - id: spicy_finish
+        name: 辣手断执
+        combo: [spicy_blind, breaking_attachment]
+        type: 控制+攻击
+        damage_tier: 极高
+        description: 先辣后剑，破执剑趁敌盲目时一击毙命
+      - id: ultimate_feast
+        name: 终极盛宴
+        combo: [pot_return, nameless_sword_intent]
+        type: 终极
+        damage_tier: 超传说级
+        description: 厨道与武道的终极融合——如盛宴开席，无人可挡
+        unlock: 两条技能线均到达第5层

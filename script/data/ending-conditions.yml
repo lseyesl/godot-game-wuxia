@@ -1,0 +1,57 @@
+ending_conditions:
+  ending_a:
+    name: 无名之名
+    type: 最佳结局
+    trigger:
+      - 第四幕选择放弃名号
+      - 交情≥过命交（level 3）的同伴人数≥2
+    result: 陆小鲜放弃假名号后，靠真实羁绊重获力量，"陆小鲜"真名号诞生
+    title_change: 假名号崩塌→空白期→真名号（modifier 1.60，稳定）
+
+  ending_b:
+    name: 借名一生
+    type: 暗色调结局
+    trigger:
+      - 第四幕选择保留名号
+    result: 陆小鲜保留假名号，靠虚名撑过最终战，但永远活在"无名先生"阴影下
+    title_change: 假名号勉强维持（modifier 1.75，不稳定）
+    note: 交情等级不影响此结局——选择保留名号本身就是对羁绊的否定
+
+  ending_c:
+    name: 无名皆无名
+    type: 苦涩结局
+    trigger:
+      - 第四幕选择放弃名号
+      - 交情≥过命交（level 3）的同伴人数<2
+    result: 陆小鲜放弃名号后修为归零，真名号无法诞生，众人合力勉强完成封印但代价惨重
+    title_change: 假名号崩塌→空白期（modifier 1.00，无加成）
+
+decision_point:
+  location: 第四幕·核心抉择
+  description: |
+    霜城守城战前夜，陆小鲜独自面对选择——
+    路线A/C：放弃名号。
+      "这个名号不是我的。它是我爹用命换来的。我一直在用他的命活着。"
+      → 假名号崩塌，进入空白期，修为归零
+      → 根据交情判定进入结局A或C
+
+    路线B：保留名号。
+      "我……我不知道没有这个名号我还剩什么。"
+      → 假名号勉强维持，以虚名之力参战
+      → 直接进入结局B
+
+  irreversible: true
+  note: 这是全剧唯一不可逆分支点。一旦选择，无法回头。
+
+bond_calculation:
+  method: 统计交情≥过命交（level 3）的同伴人数
+  companions:
+    - name: 苏暮寒
+      bond_check_points: 5
+    - name: 花弄影
+      bond_check_points: 5
+    - name: 老铁
+      bond_check_points: 5
+  threshold: 至少2名同伴达到过命交（level 3）才能达成结局A
+  maximum_possible: 3名（全部达到生死相托）
+  minimum_possible: 0名（全部止于点头之交）

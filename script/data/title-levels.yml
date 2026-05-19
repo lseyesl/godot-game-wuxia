@@ -1,0 +1,112 @@
+title_levels:
+  - level: 0
+    name: 无名
+    modifier: 1.00
+    description: 江湖无人知晓你的存在
+  - level: 1
+    name: 小有名气
+    modifier: 1.25
+    description: 有人开始议论你
+  - level: 2
+    name: 声名远播
+    modifier: 1.50
+    description: 你的名字传遍一方
+  - level: 3
+    name: 威震江湖
+    modifier: 1.75
+    description: 江湖人闻你之名而动容
+  - level: 4
+    name: 传说
+    modifier: 2.00
+    description: 你已成为不可磨灭的传奇
+
+title_states:
+  fake_title:
+    name: 假名号
+    description: "无名先生"的虚名——名号与本人不匹配
+    instability: true
+    instability_display: 等级数字闪烁
+    collapse_chance: 随剧情推进递增，第二幕末开始显现，第三幕加速
+    max_sustainable_level: 3
+    note: 假名号可以暂时达到威震江湖（level 3），但无法达到传说（level 4）——因为传说级名号需要真实事迹支撑
+  blank_period:
+    name: 空白期
+    description: 放弃名号后的零加成状态
+    modifier: 1.00
+    special:
+      - 所有名号加成消失
+      - 高级技能（需要名号加成支持的）暂时无法使用
+      - 必须依靠同伴掩护
+    duration: 从放弃名号到新名号诞生之间的战斗期间
+    note: 这是玩家体验最艰难也最深刻的段落——主题意义大于游戏难度
+  true_title:
+    name: 真名号
+    description: "陆小鲜"的实名——基于真实事迹与羁绊
+    modifier: 1.60
+    stability: true
+    source: 羁绊而非虚名
+    level_equivalent: 2.5
+    note: 真名号加成×1.60介于声名远播（×1.50）和威震江湖（×1.75）之间——不靠虚名，但靠真心做到了接近威震江湖的实力
+    advantage: 永远稳定，不存在崩塌风险
+
+title_events:
+  - id: 1
+    act: 第一幕
+    event: 泼汤事件，"无名先生"传言诞生
+    change: "0→1"
+    type: automatic
+  - id: 2
+    act: 第一幕
+    event: 传言扩散至邻镇
+    change: "1→2"
+    type: automatic
+  - id: 3
+    act: 第一幕
+    event: 击退山贼（名号加成首次生效）
+    change: 确认加成生效
+    type: automatic
+  - id: 4
+    act: 第二幕
+    event: 入云顶山脉，被奉为上宾
+    change: "2→3"
+    type: automatic
+  - id: 5
+    act: 第二幕
+    event: 论剑大会打瞌睡被解读为"闭目养神"
+    change: "3（稳定）"
+    type: automatic
+  - id: 6
+    act: 第二幕
+    event: 论道环节以做菜比喻获赞赏
+    change: "3（加固）"
+    type: automatic
+  - id: 7
+    act: 第二幕
+    event: 被迫出手，招式破绽暴露
+    change: "3→2（动摇）"
+    type: automatic
+  - id: 8
+    act: 第三幕
+    event: 入幽篁泽，名号持续不稳
+    change: "2（波动）"
+    type: automatic
+  - id: 9
+    act: 第三幕
+    event: 发现父亲真相，名号根基动摇
+    change: "2→1"
+    type: automatic
+  - id: 10
+    act: 第三幕
+    event: 骨无涯揭穿身份
+    change: "1→0（假名号崩塌）"
+    type: automatic
+  - id: 11
+    act: 第四幕
+    event: 玩家选择——放弃或保留名号
+    change: 分支
+    type: player_choice
+  - id: 12
+    act: 第四幕/结局A
+    event: "陆小鲜"真名号诞生
+    change: "0→2.5（真名号）"
+    type: conditional
